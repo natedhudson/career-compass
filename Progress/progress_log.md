@@ -51,3 +51,10 @@ First reusable function added
 Income need discovery complete
 Work-life balance need discovery complete
 Follow-up response framework established
+
+Reviewed conversation flow
+Installed pytest
+Learned Copilot in VS
+Identified transition problem
+
+python -m pytest
