@@ -62,8 +62,7 @@ if choice == "1":
     print("3. I'm no longer excited about the work I do")
     print("4. I'm concerned about my future in my current field")
     print("5. I've outgrown my current role and am ready for a new challenge")
-    print("6. My current work is negatively affecting my health, str" \
-    "ess or overall well-being")
+    print("6. My work is leaving me stressed, exhausted and/or burned out")
     print()
 
     answer = get_valid_input(
@@ -78,13 +77,11 @@ if choice == "1":
 
         print("""
 
-Income appears to be a key motivator for you right now.
+I like that mindset.
 
-That helps us better understand what you're hoping to achieve in your career change.
+Recognizing your potential is often the first step toward something bigger.
 
-Now let's look at what's making that goal harder to reach.
-
-What's the biggest thing standing between you and earning more today?
+Let's see what's standing between you and the opportunities your're looking for.
 
 1. I don't know what careers pay more
 2. I don't have the right skills
@@ -109,8 +106,9 @@ What's the biggest thing standing between you and earning more today?
 
 That's completely understandable.
 
-Many people know they want to earn more but aren't sure which careers offer strong earning potential.
+A lot of people reach this point. They know they're capable of more, but they're not sure which direction will take them there.
 
+Let's start exploring some possibilities.
 """)
         
         elif need == "2":
@@ -118,10 +116,14 @@ Many people know they want to earn more but aren't sure which careers offer stro
 
             print("""
 
-That's a common concern when considering a career change.
+That can feel frustrating.
+
+Knowing where you want to go is one thing. Feeling confident you have the skills to get there is another.
     
-Many higher-paying opportunities become more accessible as people build new skills and experience.
-    
+The good news is that skills can be built, and there are ofter more paths forward than people realize.
+
+Let's take a look at what those paths might be.
+
     """)
 
         elif need == "3":
@@ -131,10 +133,12 @@ Many higher-paying opportunities become more accessible as people build new skil
 
 That's completely understandable.
                     
-There may be more opportunities available than you realize.
-    
-Sometimes the challenge isn't a lack of options, but knowing where to look.
-    
+There are often more opportunities out there than people realize.
+
+Sometimes the hardest part isn't finding a new direction. It's knowing where to start looking.
+
+Let's see if we can uncover some possibilities together.
+
     """)
 
         elif need == "4":
@@ -142,10 +146,14 @@ Sometimes the challenge isn't a lack of options, but knowing where to look.
 
             print("""
         
-Feeling stuck can make it difficult to see what comes next.
+Feeling stuck can be frustrating.
     
-The good news is that many skills and experiences can transfer into new career paths.
-    
+But, being stuck doesn't mean you've reached the end of the road.
+
+The skills and experiences you've built along the way may open more doors than you think.
+
+Let's explore where those doors might lead.
+
     """)
 
         elif need == "5":
@@ -153,9 +161,13 @@ The good news is that many skills and experiences can transfer into new career p
 
             print("""
         
-Starting can often be the hardest part.
+That's completely understandable.
     
-Breaking a large goal into smaller steps can make the path forward much clearer.
+When you're standing at the beginning of a new path, it isn't always clear which direction to take first.
+
+The good news is that every journey starts with a single step.
+
+Let's figure out what that first step might look like for you.
 
 """)
 
@@ -166,19 +178,20 @@ Breaking a large goal into smaller steps can make the path forward much clearer.
         
 That's completely okay.
 
+You don't need to have everything figured out before you start exploring new opportunities.
 
-Many people know they want something different before they've figured out exactly what's standing in their way.
+Sometimes asking the right questions is what helps the answer become clear.
 
 """)
         
     elif answer == "2":
         user_profile["Work_life_balance"] += 5
 
-        print("A fuller balance between work and the rest of life appears to be a key motivator for you right now.")
+        print("That makes a lot of sense.")
         print()
-        print("That helps us better understand what you're hoping to improve in you career.")
+        print("Life is about more than work, and finding the right balance can make a huge difference.")
         print()
-        print("Now let's look at what would improve your work-life balance the most.")
+        print("Let's see what's having the biggest impact on you right now.")
         print("""
     
 1. More time for family and friends
@@ -189,6 +202,7 @@ Many people know they want something different before they've figured out exactl
 6. I'm not sure
 
 """)
+        
     
         need = get_valid_input(
             ["1", "2", "3", "4", "5", "6"],
@@ -266,11 +280,11 @@ When different parts of life and work overlap it isn't always easy to identify w
     elif answer == "3":
         user_profile["Purpose"] += 5
 
-        print("Finding work that feels meaningful appears to be a key motivator for you right now.")
+        print("That can be a difficult feeling to ignore.")
         print()
-        print("That helps us better understand what you're hoping to find in your career.")
+        print("When work stops feeling meaningful, it's natural to start wondering if something better is out there")
         print()
-        print("Now let's look at what would make your work feel more meaningful.")
+        print("Let's take a look at what's missing for you right now.")
         print("""
     
 1. Helping people more directly
@@ -328,7 +342,7 @@ It's understandable to look for opportunities that feel more aligned with what y
         
 Having untapped strengths or talents can leave work feeling less fulfilling than it could be.
 
-Many people begin exploring nre opportunities what they feel they have more to contribute.
+Many people begin exploring new opportunities what they feel they have more to contribute.
 
 """)
 
@@ -357,11 +371,11 @@ Sometimes it's easier to recognize the desire for more meaningful work that it i
     elif answer == "4":
         user_profile["Job_security"] += 5
 
-        print("Greater job security appears to be a key motivator for you right now.")
+        print("That's completely understandable.")
         print()
-        print("That helps us better understand what you're hoping to strengthen in your carrer.")
+        print("It's hard to focus on what's next when you're uncertain about the future.")
         print()
-        print(" Now let's look at what would help you feel more secure in your future.")
+        print("Let's take a look at what's causing the most uncertainty right now.")
         print("""
     
 1. Knowing my industry has a strong future
@@ -398,23 +412,25 @@ Sometimes it's easier to recognize the desire for more meaningful work that it i
         elif need == "6":
             user_needs["Job_security"] = "unclear"
 
-
-
-
-
     elif answer == "5":
         user_profile["Growth"] += 5
 
-        print("A new challenge can be an exciting opportunity for growth.")
+        print("That's a great sign!")
         print()
-        print("Let's explore careers that offer variety and advancement.")
+        print("Sometimes outgrowing a role is a sign that it's time to start looking toward the next horizon.")
+        print()
+        print("Let's see what's making you feel ready for that next step.")
+        print()
 
     elif answer == "6":
         user_profile["Well-being"] += 5
 
-        print("When work begins affecting your well-being, it may be a sign that something needs to change.")
+        print("That can be difficult to carry day after day.")
         print()
-        print("Let's explore careers that may be a healthier long-term fit.")
+        print("Work is only one part of life, and it shouldn't come at the expense of your well-being.")
+        print()
+        print("Let's take a look at what's affecting you the most.")
+        print()
 
 elif choice == "2":
         print("Now we're talking! Let's see what we can do to get you to the next level.")
