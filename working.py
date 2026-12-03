@@ -1,3 +1,6 @@
+# Career Compass
+# Create by: Nate Hudson 10/2026
+
 import random
 
 def get_valid_input(valid_options, error_message):
@@ -15,30 +18,31 @@ user_profile = {
     "Purpose": 0,
     "Job_security": 0,
     "Growth": 0,
-    "Well-being": 0,
+    "Well_being": 0,
 }
 
 user_needs = {}
 
 
-print("Welcome to Career Compass! Your next adventure starts here.")
+print("Welcome to Career Compass!")
 print()
-print("So, what brings you here today?")
+print("I'm here to help you explore opportunities, overcome obstacles, and better understand your next steps.")
 print()
-print("Pick an area for us to look at together. You can always come back and explore other areas later.")
+print("Which path would you like to explore?")
 print()
 
 options = [
-    "1. See what careers might be a good fit for me",
+    "1. Explore careers that might be a good fit for me",
     "2. Take my career to the next level",
-    "3. Trying to find a job",
+    "3. Find a job",
     "4. Improve my resume",
     "5. Prepare for interviews",
-    "6. Further my education",
-    "7. I'm not sure"
+    "6. Continue my education",
+    "7. I'm not sure yet"
 ]
 
 for option in options:
+    
     print(option)
 
 print()
@@ -81,7 +85,7 @@ I like that mindset.
 
 Recognizing your potential is often the first step toward something bigger.
 
-Let's see what's standing between you and the opportunities your're looking for.
+Let's see what's standing between you and the opportunities you're looking for.
 
 1. I don't know what careers pay more
 2. I don't have the right skills
@@ -120,7 +124,7 @@ That can feel frustrating.
 
 Knowing where you want to go is one thing. Feeling confident you have the skills to get there is another.
     
-The good news is that skills can be built, and there are ofter more paths forward than people realize.
+The good news is that skills can be built, and there are often more paths forward than people realize.
 
 Let's take a look at what those paths might be.
 
@@ -148,7 +152,7 @@ Let's see if we can uncover some possibilities together.
         
 Feeling stuck can be frustrating.
     
-But, being stuck doesn't mean you've reached the end of the road.
+But being stuck doesn't mean you've reached the end of the road.
 
 The skills and experiences you've built along the way may open more doors than you think.
 
@@ -180,7 +184,7 @@ That's completely okay.
 
 You don't need to have everything figured out before you start exploring new opportunities.
 
-Sometimes asking the right questions is what helps the answer become clear.
+Sometimes asking the right questions is what helps the answers become clear.
 
 """)
         
@@ -194,11 +198,11 @@ Sometimes asking the right questions is what helps the answer become clear.
         print("Let's see what's having the biggest impact on you right now.")
         print("""
     
-1. More time for family and friends
-2. More time to rest and recharge
-3. Less stress outside of work
-4. More flexibility in my schedule
-5. Better alignment between work and personal life
+1. I don't have enough time for family and friends
+2. I rarely have time to rest and recharge
+3. Work-related stress follows me home
+4. My schedule doesn't give me enough flexibility
+5. My work no longer fits the life I want
 6. I'm not sure
 
 """)
@@ -216,9 +220,13 @@ Sometimes asking the right questions is what helps the answer become clear.
 
             print("""
 
-Many people start exploring career changes when work leaves too little time for the people who matter most.
+That can be difficult.
 
-Finding a better balance between work and personal relationships can have a meaningful impact on overall well-being.
+The people we care about are often the reason we work so hard in the first place.
+
+When work begins taking too much time away from them, it's natural to start looking for a better balance.
+
+Let's explore what a healthier balance might look like for you.
         
         """)
     
@@ -227,9 +235,13 @@ Finding a better balance between work and personal relationships can have a mean
 
             print("""
         
-Making time for rest isn't a luxury. It's an important part of maintaining health, energy, and overall satisfaction.
-        
-When work leaves too little room to recharge, the effects can add up over time.
+That can wear on you over time.
+
+Everyone needs time to rest and recharge, but work doesn't always leave room for it.
+
+When that happens, it's natural to start wondering if there's a different way forward.
+
+Let's explore what a healthier pace might look like for you.
         
         """)
     
@@ -237,10 +249,14 @@ When work leaves too little room to recharge, the effects can add up over time.
             user_needs["Work_life_balance"] = "less_stress"
 
             print("""
-        
-Stress has a way of affecting more that just the workday.
 
-When work-related stress begins carrying over into the rest of life, it's understandable to start looking for a healthier balance.
+That can be difficult to carry day after day.
+
+When stress follows us home, it can start affecting far more than just our work lives.
+
+It's completely understandable to want a healthier balance when work begins taking that kind of toll.
+
+Let's explore what a less stressful path might look like for you.
 
 """)
     
@@ -248,10 +264,14 @@ When work-related stress begins carrying over into the rest of life, it's unders
             user_needs["Work_life_balance"] = "schedule_flexibility"
 
             print("""
-        
-Flexibility can make a meaningful difference in overall quality of life.
 
-Many people begin exploring new opportunities when their current schedule no longer fits their needs.
+That can be frustrating.
+
+We all have responsibilities, priorities, and commitments outside of work.
+
+When your schedule no longer leaves room for them, it's natural to start wanting something more flexible.
+
+Let's explore what a better fit might look like for you.
 
 """)
 
@@ -260,9 +280,13 @@ Many people begin exploring new opportunities when their current schedule no lon
 
             print("""
         
-As priorities change, it's natural for what people want from their careers to change as well.
+That makes a lot of sense.
 
-Many people begin exploring new opportunities when their work no longer fits the life they want outside of it.
+Our careers don't exist separately from the rest of our lives.
+
+When work no longer fits the life you want, it's natural to start looking for a better balance.
+
+Let's explore what that balance might look like for you.
 
 """)
     
@@ -273,7 +297,11 @@ Many people begin exploring new opportunities when their work no longer fits the
         
 That's completely okay.
 
-When different parts of life and work overlap it isn't always easy to identify what's affecting your balance the most.
+You don't need to have everything figured out before you start exploring ways to improve your balance.
+
+Sometimes asking the right questions is what helps the answers become clear.
+
+Let's see what we can discover together.
 
 """)
 
@@ -282,16 +310,16 @@ When different parts of life and work overlap it isn't always easy to identify w
 
         print("That can be a difficult feeling to ignore.")
         print()
-        print("When work stops feeling meaningful, it's natural to start wondering if something better is out there")
+        print("When work stops feeling meaningful, it's natural to start wondering if something better is out there.")
         print()
         print("Let's take a look at what's missing for you right now.")
         print("""
     
-1. Helping people more directly
-2. Feeling that my work makes a positive difference
-3. Working toward something I believe in
-4. Using more of my strengths and talents
-5. Feeling more connected to my work
+1. I don't feel like I'm helping people in a meaningful way
+2. I don't feel like my work makes a positive difference
+3. My work isn't connected to something I believe in 
+4. I don't feel like I'm using my strengths and talents enough
+5. I feel disconnected from the work I do
 6. I'm not sure
     
     """)
@@ -308,9 +336,13 @@ When different parts of life and work overlap it isn't always easy to identify w
 
             print("""
         
-For many people, meaningful work begins with knowing that their efforts are helping someone in a tangible way.
+That makes a lot of sense.
 
-It's understandable that having a more direct impact would be important to you.
+For many people, meaningful work isn't just about what they do. It's about knowing their efforts are helping someone in a meaningful way.
+
+When that feeling is missing, it's natural to start looking for something more.
+
+Let's explore what that might look like for you.
 
 """)
 
@@ -318,9 +350,13 @@ It's understandable that having a more direct impact would be important to you.
             user_needs["Purpose"] = "positive_difference"
 
             print("""
-Many people find greater satisfaction in their work when they believe their efforts contribute to something worthwhile.
+That can be difficult.
 
-Knowing that your work has a positive impact can make even difficult work feel more meaningful.
+Knowing that your work is making a positive difference can give even challenging days a greater sense of purpose.
+
+When that feeling is missing. it's natural to start looking for something that feels more impactful.
+
+Let's explore what that might look like for you.
 
 """)
 
@@ -329,9 +365,13 @@ Knowing that your work has a positive impact can make even difficult work feel m
 
             print("""
 
+That makes a lot of sense.
+
 Work often feels more meaningful when it reflects the values and beliefs that matter most to us.
 
-It's understandable to look for opportunities that feel more aligned with what you believe in.
+When that connection is missing, it's natural to start looking for something that feels more aligned.
+
+Let's explore what that alignment might look like for you.
 
 """)
 
@@ -340,9 +380,13 @@ It's understandable to look for opportunities that feel more aligned with what y
 
             print("""
         
-Having untapped strengths or talents can leave work feeling less fulfilling than it could be.
+That makes a lot of sense.
 
-Many people begin exploring new opportunities what they feel they have more to contribute.
+Few things are more frustrating than knowing you're capable of more but not having the opportunity to use your strengths fully.
+
+When that happens, it's natural to start looking for work that feels more challenging and rewarding.
+
+Let's explore what that might look like for you.
 
 """)
 
@@ -350,10 +394,14 @@ Many people begin exploring new opportunities what they feel they have more to c
             user_needs["Purpose"] = "work_connection"
 
             print("""
-        
-Feeling disconnected from your work can make even important tasks seem less meaningful.
 
-Building a stronger connection to the work itself is often an important part of finding greater purpose.
+That makes a lot of sense.
+
+It's difficult to stay engaged in work that no longer feels connected to who you are or what matters to you.
+
+When that connection starts to fade, it's natural to begin looking for something more meaningful.
+
+Let's explore what that connection might look like for you.
 
 """)
 
@@ -364,7 +412,11 @@ Building a stronger connection to the work itself is often an important part of 
         
 That's completely okay.
 
-Sometimes it's easier to recognize the desire for more meaningful work that it is to explain exactly why.
+Sometimes it's easier to recognize that something feels missing than it is to explain exactly what it is.
+
+Part of this journey is figuring that out, and you're already taking that first step.
+
+Let's keep exploring and see what resonates with you.
 
 """)
 
@@ -378,11 +430,11 @@ Sometimes it's easier to recognize the desire for more meaningful work that it i
         print("Let's take a look at what's causing the most uncertainty right now.")
         print("""
     
-1. Knowing my industry has a strong future
-2. Having a clearer picture of where my career is headed
-3. Building skills that employers will continue to need
-4. Feeling confident about my financial future
-5. Worrying less about layoffs or unexpected job changes
+1. I'm not sure my industry has a strong future
+2. I don't have a clear picture of where my career is headed
+3. I worry my skills may become outdated or less marketable
+4. I'm concerned about my financial future
+5. I worry about layoffs or unexpected job changes
 6. I'm not sure
 
 """)
@@ -423,7 +475,7 @@ Sometimes it's easier to recognize the desire for more meaningful work that it i
         print()
 
     elif answer == "6":
-        user_profile["Well-being"] += 5
+        user_profile["Well_being"] += 5
 
         print("That can be difficult to carry day after day.")
         print()
