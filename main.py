@@ -1,171 +1,551 @@
+# Career Compass
+# Create by: Nate Hudson 10/2026
+
 import random
+
+def get_valid_input(valid_options, error_message):
+    answer = input("> ").strip()
+
+    while answer not in valid_options:
+        print(error_message)
+        answer = input("> ").strip()
+
+    return answer
+
 user_profile = {
     "Income": 0,
     "Work_life_balance": 0,
     "Purpose": 0,
     "Job_security": 0,
     "Growth": 0,
-    "Well-being": 0,
+    "Well_being": 0,
 }
 
+user_needs = {}
 
-print("Welcome to Career Compass! Your next adventure starts here.")
+
+print("Welcome to Career Compass!")
 print()
-print("So, what brings you here today?")
+print("I'm here to help you explore opportunities, overcome obstacles, and better understand your next steps.")
 print()
-print("Pick an area for us to look at together. You can always come back and explore other areas later.")
+print("Which path would you like to explore?")
 print()
 
 options = [
-    "1. See what careers might be a good fit for me",
+    "1. Explore careers that might be a good fit for me",
     "2. Take my career to the next level",
-    "3. Trying to find a job",
+    "3. Find a job",
     "4. Improve my resume",
     "5. Prepare for interviews",
-    "6. Further my education",
-    "7. I'm not sure"
+    "6. Continue my education",
+    "7. I'm not sure yet"
 ]
 
 for option in options:
+    
     print(option)
 
 print()
 
-choice = input("> ").strip()
-
-while choice not in ["1", "2", "3", "4", "5", "6", "7"]:
-    print("Please enter a valid option (1-7).")
-    choice = input("> ").strip()
+choice = get_valid_input(
+    ["1", "2", "3", "4", "5", "6", "7"],
+    "Please enter a valid option (1-7)."
+)
 
 print()
 
 if choice == "1":
-    print("There are plenty of options out there! Let's explore what careers might be a good fit for you.")
+    print("You're in the right place!")
     print()
-    print("What is motivating you to explore a new career?")
+    print("People explore new careers for all kinds of reasons.")
+    print()
+    print("What made you decide that now might be the right time for a change?")
     print()
     print("1. I know I'm capable of more and want to earn more")
-    print("2. Better work-life balance")
-    print("3. My current work isn't meaningful to me")
-    print("4. Greater job security")
-    print("5. I've outgrown my current role and want a new challenge")
-    print("6. My current work is negatively affecting my well-being")
+    print("2. Work is taking too much from the rest of my life")
+    print("3. I'm no longer excited about the work I do")
+    print("4. I'm concerned about my future in my current field")
+    print("5. I've outgrown my current role and am ready for a new challenge")
+    print("6. My work is leaving me stressed, exhausted and/or burned out")
     print()
 
-answer = input("> ").strip()
-
-while answer not in ["1", "2", "3", "4", "5", "6"]:
-    print("Please enter a valid option (1-6).")
-    answer = input("> ").strip()
-
-print()
-
-if answer == "1":
-    user_profile["Income"] += 5
-
-    print("""
-Income appears to be a key motivator for you right now.
-
-That helps us better understand what you're hoping to achieve in your career change.
-    """)
-
-elif answer == "2":
-    user_profile["Work_life_balance"] += 5
-
-    print("Work-life balance can have a huge impact on quality of life.")
-    print()
-    print("Let's explore careers known for flexibility.")
-
-elif answer == "3":
-    user_profile["Purpose"] += 5
-
-    print("Meaningful work appears to be an important factor in your career search.")
-    print()
-    print("That's valuable to know as we continue exploring what a good career looks like for you.")
-
-elif answer == "4":
-    user_profile["Job_security"] += 5
-
-    print("Job security is important in an uncertain economy.")
-    print()
-    print("Let's explore careers known for stability.")
-
-elif answer == "5":
-    user_profile["Growth"] += 5
-
-    print("A new challenge can be an exciting opportunity for growth.")
-    print()
-    print("Let's explore careers that offer variety and advancement.")
-
-elif answer == "6":
-    user_profile["Well-being"] += 5
-
-    print("When work begins affecting your well-being, it may be a sign that something needs to change.")
-    print()
-    print("Let's explore careers that may be a healthier long-term fit.") 
-
-elif choice == "2":
-    print("Now we're talking! Let's see what we can do to get you to the next level.")
-    print()
-    print("What would make you feel most successful one year from now?")
-    print()
-    print("1. Earning significantly more than I do today")
-    print("2. Having more time and energy outside of work")
-    print("3. Feeling that my work makes a meaningful difference")
-    print("4. Feeling secure in my job and career path")
-    print("5. Taking on new challenges and responsibilities")
-    print("6. Feeling healthier and less stressed overall")
-    print()
-
-    answer = input("> ").strip()
-
-    while answer not in ["1", "2", "3", "4", "5", "6"]:
-        print("Please enter a valid option (1-6).")
-        answer = input("> ").strip()
+    answer = get_valid_input(
+        ["1", "2", "3", "4", "5", "6"],
+        "Please enter a valid option (1-6)."
+)
 
     print()
 
     if answer == "1":
         user_profile["Income"] += 5
 
-        print("Improving your financial situation appears to be an important part of your definition of success.")
-        print()
-        print("Let's explore opportunities that can help increase your earning potential.")
+        print("""
 
+I like that mindset.
+
+Recognizing your potential is often the first step toward something bigger.
+
+Let's see what's standing between you and the opportunities you're looking for.
+
+1. I don't know what careers pay more
+2. I don't have the right skills
+3. I don't know what opportunities are available
+4. I feel stuck in my current path
+5. I don't know where to start
+6. I haven't figured that out yet
+
+""")
+
+        need = get_valid_input(
+        ["1", "2", "3", "4", "5", "6"],
+        "Please enter a valid option (1-6)."
+)
+
+        print()
+
+        if need == "1":
+            user_needs["Income"] = "career_information"
+
+            print("""
+
+That's completely understandable.
+
+A lot of people reach this point. They know they're capable of more, but they're not sure which direction will take them there.
+
+Let's start exploring some possibilities.
+""")
+        
+        elif need == "2":
+            user_needs["Income"] = "skills_gap"
+
+            print("""
+
+That can feel frustrating.
+
+Knowing where you want to go is one thing. Feeling confident you have the skills to get there is another.
+    
+The good news is that skills can be built, and there are often more paths forward than people realize.
+
+Let's take a look at what those paths might be.
+
+    """)
+
+        elif need == "3":
+            user_needs["Income"] = "opportunity_awareness"
+
+            print("""
+
+That's completely understandable.
+                    
+There are often more opportunities out there than people realize.
+
+Sometimes the hardest part isn't finding a new direction. It's knowing where to start looking.
+
+Let's see if we can uncover some possibilities together.
+
+    """)
+
+        elif need == "4":
+            user_needs["Income"] = "career_stagnation"
+
+            print("""
+        
+Feeling stuck can be frustrating.
+    
+But being stuck doesn't mean you've reached the end of the road.
+
+The skills and experiences you've built along the way may open more doors than you think.
+
+Let's explore where those doors might lead.
+
+    """)
+
+        elif need == "5":
+            user_needs["Income"] = "starting_point"
+
+            print("""
+        
+That's completely understandable.
+    
+When you're standing at the beginning of a new path, it isn't always clear which direction to take first.
+
+The good news is that every journey starts with a single step.
+
+Let's figure out what that first step might look like for you.
+
+""")
+
+        elif need == "6":
+            user_needs["Income"] = "unclear"
+
+            print("""
+        
+That's completely okay.
+
+You don't need to have everything figured out before you start exploring new opportunities.
+
+Sometimes asking the right questions is what helps the answers become clear.
+
+""")
+        
     elif answer == "2":
         user_profile["Work_life_balance"] += 5
 
-        print("Having more time and energy outside of work can have a meaningful impact on overall quality of life.")
+        print("That makes a lot of sense.")
         print()
-        print("Let's explore opportunities that may provide greater balance and flexibility.")
+        print("Life is about more than work, and finding the right balance can make a huge difference.")
+        print()
+        print("Let's see what's having the biggest impact on you right now.")
+        print("""
+    
+1. I don't have enough time for family and friends
+2. I rarely have time to rest and recharge
+3. Work-related stress follows me home
+4. My schedule doesn't give me enough flexibility
+5. My work no longer fits the life I want
+6. I'm not sure
+
+""")
+        
+    
+        need = get_valid_input(
+            ["1", "2", "3", "4", "5", "6"],
+            "Please enter a valid option (1-6)."
+        )
+
+        print()
+
+        if need == "1":
+            user_needs["Work_life_balance"] = "family_time"
+
+            print("""
+
+That can be difficult.
+
+The people we care about are often the reason we work so hard in the first place.
+
+When work begins taking too much time away from them, it's natural to start looking for a better balance.
+
+Let's explore what a healthier balance might look like for you.
+        
+        """)
+    
+        elif need == "2":
+            user_needs["Work_life_balance"] = "recovery_time"
+
+            print("""
+        
+That can wear on you over time.
+
+Everyone needs time to rest and recharge, but work doesn't always leave room for it.
+
+When that happens, it's natural to start wondering if there's a different way forward.
+
+Let's explore what a healthier pace might look like for you.
+        
+        """)
+    
+        elif need == "3":
+            user_needs["Work_life_balance"] = "less_stress"
+
+            print("""
+
+That can be difficult to carry day after day.
+
+When stress follows us home, it can start affecting far more than just our work lives.
+
+It's completely understandable to want a healthier balance when work begins taking that kind of toll.
+
+Let's explore what a less stressful path might look like for you.
+
+""")
+    
+        elif need == "4":
+            user_needs["Work_life_balance"] = "schedule_flexibility"
+
+            print("""
+
+That can be frustrating.
+
+We all have responsibilities, priorities, and commitments outside of work.
+
+When your schedule no longer leaves room for them, it's natural to start wanting something more flexible.
+
+Let's explore what a better fit might look like for you.
+
+""")
+
+        elif need == "5":
+            user_needs["Work_life_balance"] = "work_life_alignment"
+
+            print("""
+        
+That makes a lot of sense.
+
+Our careers don't exist separately from the rest of our lives.
+
+When work no longer fits the life you want, it's natural to start looking for a better balance.
+
+Let's explore what that balance might look like for you.
+
+""")
+    
+        elif need == "6":
+            user_needs["Work_life_balance"] = "unclear"
+
+            print("""
+        
+That's completely okay.
+
+You don't need to have everything figured out before you start exploring ways to improve your balance.
+
+Sometimes asking the right questions is what helps the answers become clear.
+
+Let's see what we can discover together.
+
+""")
 
     elif answer == "3":
         user_profile["Purpose"] += 5
-        
-        print("Making a meaningful contribution appears to be an important to you.")
+
+        print("That can be a difficult feeling to ignore.")
         print()
-        print("Let's explore opportunities that align with the impact you'd like to have.")
+        print("When work stops feeling meaningful, it's natural to start wondering if something better is out there.")
+        print()
+        print("Let's take a look at what's missing for you right now.")
+        print("""
+    
+1. I don't feel like I'm helping people in a meaningful way
+2. I don't feel like my work makes a positive difference
+3. My work isn't connected to something I believe in 
+4. I don't feel like I'm using my strengths and talents enough
+5. I feel disconnected from the work I do
+6. I'm not sure
+    
+    """)
+
+        need = get_valid_input(
+            ["1", "2", "3", "4", "5", "6"],
+            "Please enter a valid option (1-6)."
+        )
+    
+        print()
+
+        if need == "1":
+            user_needs["Purpose"] = "direct_impact"
+
+            print("""
         
+That makes a lot of sense.
+
+For many people, meaningful work isn't just about what they do. It's about knowing their efforts are helping someone in a meaningful way.
+
+When that feeling is missing, it's natural to start looking for something more.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need == "2":
+            user_needs["Purpose"] = "positive_difference"
+
+            print("""
+That can be difficult.
+
+Knowing that your work is making a positive difference can give even challenging days a greater sense of purpose.
+
+When that feeling is missing. it's natural to start looking for something that feels more impactful.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need == "3":
+            user_needs["Purpose"] = "values_alignment"
+
+            print("""
+
+That makes a lot of sense.
+
+Work often feels more meaningful when it reflects the values and beliefs that matter most to us.
+
+When that connection is missing, it's natural to start looking for something that feels more aligned.
+
+Let's explore what that alignment might look like for you.
+
+""")
+
+        elif need == "4":
+            user_needs["Purpose"] = "strength_utilization"
+
+            print("""
+        
+That makes a lot of sense.
+
+Few things are more frustrating than knowing you're capable of more but not having the opportunity to use your strengths fully.
+
+When that happens, it's natural to start looking for work that feels more challenging and rewarding.
+
+Let's explore what that might look like for you.
+
+""")
+
+        elif need == "5":
+            user_needs["Purpose"] = "work_connection"
+
+            print("""
+
+That makes a lot of sense.
+
+It's difficult to stay engaged in work that no longer feels connected to who you are or what matters to you.
+
+When that connection starts to fade, it's natural to begin looking for something more meaningful.
+
+Let's explore what that connection might look like for you.
+
+""")
+
+        elif need == "6":
+            user_needs["Purpose"] = "unclear"
+
+            print("""
+        
+That's completely okay.
+
+Sometimes it's easier to recognize that something feels missing than it is to explain exactly what it is.
+
+Part of this journey is figuring that out, and you're already taking that first step.
+
+Let's keep exploring and see what resonates with you.
+
+""")
+
     elif answer == "4":
         user_profile["Job_security"] += 5
 
-        print("Feeling secure about your future can provide confidence and peace of mind.")
+        print("That's completely understandable.")
         print()
-        print("Let's explore opportunities that may provide greater stability and security.")
+        print("It's hard to focus on what's next when you're uncertain about the future.")
+        print()
+        print("Let's take a look at what's causing the most uncertainty right now.")
+        print("""
     
+1. I'm not sure my industry has a strong future
+2. I don't have a clear picture of where my career is headed
+3. I worry my skills may become outdated or less marketable
+4. I'm concerned about my financial future
+5. I worry about layoffs or unexpected job changes
+6. I'm not sure
+
+""")
+
+        need = get_valid_input(
+            ["1", "2", "3", "4", "5", "6"],
+            "Please enter a valid option (1-6)."
+        )
+        
+        print()
+
+        if need == "1":
+            user_needs["Job_security"] = "future_viability"
+
+        elif need == "2":
+            user_needs["Job_security"] = "career_direction"
+
+        elif need == "3":
+            user_needs["Job_security"] = "marketable_skills"
+
+        elif need == "4":
+            user_needs["Job_security"] = "financial_stability"
+
+        elif need == "5":
+            user_needs["Job_security"] = "employment_stability"
+
+        elif need == "6":
+            user_needs["Job_security"] = "unclear"
+
     elif answer == "5":
         user_profile["Growth"] += 5
 
-        print("Continued growth and new challenges can be energizing and rewarding.")
+        print("That's a great sign!")
         print()
-        print("Let's explore opportunities that may provide new challenges and responsibilities.")
-    
-    elif answer == "6":
-        user_profile["Well-being"] += 5
+        print("Sometimes outgrowing a role is a sign that it's time to start looking toward the next horizon.")
+        print()
+        print("Let's see what's making you feel ready for that next step.")
+        print()
 
-        print("Prioritizing your health and well-being is important for long-term success.")
+    elif answer == "6":
+        user_profile["Well_being"] += 5
+
+        print("That can be difficult to carry day after day.")
         print()
-        print("Let's explore opportunities that may provide a healthier work environment and reduce stress.")
+        print("Work is only one part of life, and it shouldn't come at the expense of your well-being.")
+        print()
+        print("Let's take a look at what's affecting you the most.")
+        print()
+
+elif choice == "2":
+        print("Now we're talking! Let's see what we can do to get you to the next level.")
+        print()
+        print("What would make you feel most successful one year from now?")
+        print()
+        print("1. Earning significantly more than I do today")
+        print("2. Having more time and energy outside of work")
+        print("3. Feeling that my work makes a meaningful difference")
+        print("4. Feeling secure in my job and career path")
+        print("5. Taking on new challenges and responsibilities")
+        print("6. Feeling healthier and less stressed overall")
+        print()
+
+        answer = input("> ").strip()
+
+        while answer not in ["1", "2", "3", "4", "5", "6"]:
+            print("Please enter a valid option (1-6).")
+            answer = input("> ").strip()
+
+        print()
+
+        if answer == "1":
+            user_profile["Income"] += 5
+
+            print("Improving your financial situation appears to be an important part of your definition of success.")
+            print()
+            print("Let's explore opportunities that can help increase your earning potential.")
+
+        elif answer == "2":
+            user_profile["Work_life_balance"] += 5
+
+            print("Having more time and energy outside of work can have a meaningful impact on overall quality of life.")
+            print()
+            print("Let's explore opportunities that may provide greater balance and flexibility.")
+
+        elif answer == "3":
+            user_profile["Purpose"] += 5
+        
+            print("Making a meaningful contribution appears to be an important to you.")
+            print()
+            print("Let's explore opportunities that align with the impact you'd like to have.")
+        
+        elif answer == "4":
+            user_profile["Job_security"] += 5
+
+            print("Feeling secure about your future can provide confidence and peace of mind.")
+            print()
+            print("Let's explore opportunities that may provide greater stability and security.")
+    
+        elif answer == "5":
+            user_profile["Growth"] += 5
+
+            print("Continued growth and new challenges can be energizing and rewarding.")
+            print()
+            print("Let's explore opportunities that may provide new challenges and responsibilities.")
+    
+        elif answer == "6":
+            user_profile["Well-being"] += 5
+
+            print("Prioritizing your health and well-being is important for long-term success.")
+            print()
+            print("Let's explore opportunities that may provide a healthier work environment and reduce stress.")
 
 elif choice == "3":
     print("Imagine you receive a job offer tomorrow.")
