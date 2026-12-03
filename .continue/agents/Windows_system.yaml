@@ -1,0 +1,41 @@
+name: Nate Windows
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Mistral Small
+    provider: ollama
+    model: mistral-small:latest
+    roles:
+      - chat
+
+  - name: Qwen3 Coder
+    provider: ollama
+    model: qwen3-coder:latest
+    roles:
+      - edit
+      - apply
+      - autocomplete
+      - chat
+
+  - name: Phi 4
+    provider: ollama
+    model: phi4:latest
+    roles:
+      - chat
+      - edit
+
+  - name: Llama 3.2 Vision
+    provider: ollama
+    model: llama3.2-vision:latest
+
+  - name: Gemma 3
+    provider: ollama
+    model: gemma3:latest
+
+  - name: Qwen3
+    provider: ollama
+    model: qwen3:latest
+
+
+   

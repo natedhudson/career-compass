@@ -1,0 +1,25 @@
+name: Nate Linux
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Qwen 2.5 Coder
+    provider: ollama
+    model: qwen2.5-coder:1.5b
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+
+  - name: Llama 3.2
+    provider: ollama
+    model: llama3.2:3b
+    roles:
+      - chat
+
+  - name: Gemma 2
+    provider: ollama
+    model: gemma2:2b
+    roles:
+      - chat
